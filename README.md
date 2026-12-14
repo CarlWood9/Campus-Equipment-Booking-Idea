@@ -15,4 +15,6 @@ Students and staff often need shared equipment such as cameras, projectors and l
 - Equipment staff who manage, approve and track loans
 
 ## Benefits
-To be added
+- Fewer double bookings, because everyone sees live availability
+- Less time wasted on paper forms, emails and trips to check equipment
+- Clear records of who borrowed what and when it was returned
