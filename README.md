@@ -10,7 +10,9 @@ Students and staff often need shared equipment such as cameras, projectors and l
 - Equipment staff approve requests and record returns
 
 ## Target users
-To be added
+- Students who need equipment for coursework and projects
+- Lecturers and teaching assistants who need equipment for classes
+- Equipment staff who manage, approve and track loans
 
 ## Benefits
 To be added
